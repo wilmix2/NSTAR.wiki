@@ -37,3 +37,26 @@ Advantages:
 > NStar  also  executes  .exe of  VB.net ,VC++ files;
 
 since  C# .exe  is no use  at all.
+
+Program-1
+=========
+<DOTNET>
+
+
+
+
+public class index {
+
+<MAIN> // main function of NSTAR 
+   
+
+HTML.displayhtml("mob.html"); //this   statement  display mob.html contents
+
+
+  </MAIN>
+}
+
+
+
+
+</DOTNET>
