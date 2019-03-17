@@ -1,12 +1,10 @@
 Welcome to the NSTAR wiki!
 ==========================
 
-
 # NSTAR
 ========
 
-NSTAR  is  invented by  wilmix   jemin  j  in   JDollar P.L  for   DOTNET Platform
-
+NSTAR Framework  is  invented by  wilmix jemin  j  at  Dotnet  and it is  the  best  Framework and  it  is   focused  on     Mobile  Webapplication  and  MobileApps  with  Dotnet frameworks,  and  it  has  Advanced Oops. It  also  supports obfuscation, Code Security, and it  is Learnable .
 
 
 SYNTAX:
@@ -32,14 +30,17 @@ SYNTAX:
 Advantages:
 ============
 
-> NStar  is   used only  in windows  platform.
+NStar is used only in windows platform.
 
-> NStar  also  executes  .exe of  VB.net ,VC++ files;
+NStar also executes .exe of VB.net ,VC++ , C#.exe files;
 
-since  C# .exe  is no use  at all.
+ NStar  is  learnable  Framework  that  is  JAVA or  DOTNET  professionals  can  follow  it.
 
-Program-1
-=========
+
+
+Program-1:
+==========
+
 <DOTNET>
 
 
@@ -47,10 +48,10 @@ Program-1
 
 public class index {
 
-<MAIN> // main function of NSTAR 
+<MAIN>
    
 
-HTML.displayhtml("mob.html"); //this   statement  display mob.html contents
+HTML.displayhtml("mob.html"); // this   statement  display mob.html contents.
 
 
   </MAIN>
